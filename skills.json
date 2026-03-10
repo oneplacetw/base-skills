@@ -1,0 +1,48 @@
+{
+  "name": "martin-base-skills",
+  "description": "A collection of essential skills to be installed by OpenClaw.",
+  "skills": [
+    {
+      "name": "self-improving-agent",
+      "author": "pskoett",
+      "url": "https://clawhub.ai/pskoett/self-improving-agent",
+      "repository": "https://github.com/pskoett/self-improving-agent"
+    },
+    {
+      "name": "find-skills",
+      "author": "JimLiuxinghai",
+      "url": "https://clawhub.ai/JimLiuxinghai/find-skills",
+      "repository": "https://github.com/JimLiuxinghai/find-skills"
+    },
+    {
+      "name": "gog",
+      "author": "steipete",
+      "url": "https://clawhub.ai/steipete/gog",
+      "repository": "https://github.com/steipete/gog"
+    },
+    {
+      "name": "agent-browser",
+      "author": "TheSethRose",
+      "url": "https://clawhub.ai/TheSethRose/agent-browser",
+      "repository": "https://github.com/TheSethRose/agent-browser"
+    },
+    {
+      "name": "summarize",
+      "author": "steipete",
+      "url": "https://clawhub.ai/steipete/summarize",
+      "repository": "https://github.com/steipete/summarize"
+    },
+    {
+      "name": "agent-autopilot",
+      "author": "edoserbia",
+      "url": "https://clawhub.ai/edoserbia/agent-autopilot",
+      "repository": "https://github.com/edoserbia/agent-autopilot"
+    },
+    {
+      "name": "diagram-generator",
+      "author": "Matthewyin",
+      "url": "https://clawhub.ai/Matthewyin/diagram-generator",
+      "repository": "https://github.com/Matthewyin/diagram-generator"
+    }
+  ]
+}
